@@ -208,6 +208,7 @@ export function RadialVariantDial({
           </DialSliceRing>
         </div>
       </div>
+      </div>
       <p className="radial-dial__status">
         {colorLead && !size
           ? shown
