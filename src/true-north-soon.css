@@ -83,11 +83,10 @@
 
 .tn-soon__mark {
   position: relative;
-  width: 68px;
+  width: 108px;
   height: auto;
-  margin: 0 auto 20px;
-  filter: drop-shadow(0 0 12px rgba(201, 168, 76, 0.35));
-  animation: tn-soon-tilt 8s ease-in-out infinite;
+  margin: 0 auto 18px;
+  filter: none;
 }
 
 .tn-soon__kicker {
