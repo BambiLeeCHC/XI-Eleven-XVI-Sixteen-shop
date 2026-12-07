@@ -477,7 +477,7 @@ body:has(.store-shell.is-north-path.is-plain) {
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
-  background: #070b16 url("/north/backs/celestial.webp") center / cover no-repeat;
+  background: #070b16 url("/north/backs/celestial-hd.webp") center / cover no-repeat;
 }
 
 .heirloom-field video {
