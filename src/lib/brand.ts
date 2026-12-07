@@ -2,8 +2,7 @@
 
 import { TRUE_NORTH_FREE_ACCESS } from "./freeAccess";
 
-export const CREST_URL =
-  "https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/projects/ce987dab-503d-4ae5-b4c4-bd584c4baf19/brand-assets/brand-xi-xvi-crest/xi-xvi-crest-logo.png?v=gold-shield";
+export const CREST_URL = "/journal/logo-gold.png";
 
 export const IMPACT_HERO_URL =
   "https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/projects/ce987dab-503d-4ae5-b4c4-bd584c4baf19/content-assets/content-unbothered-hero/hero-locked-impact.jpg";
