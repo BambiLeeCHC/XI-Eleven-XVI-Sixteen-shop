@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 
 const FILMS = [
-  "/north/backs/celestial.mp4",
-  "/north/backs/pearl.mp4",
-  "/north/backs/stained.mp4",
+  "/north/backs/celestial-hd.mp4",
+  "/north/backs/pearl-hd.mp4",
+  "/north/backs/stained-hd.mp4",
 ];
 
 /** Card-back fly-throughs behind True North. One back at a time. */
