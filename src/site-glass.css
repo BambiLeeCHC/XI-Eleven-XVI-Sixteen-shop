@@ -491,7 +491,7 @@ body:has(.store-shell.is-north-path.is-plain) {
 .heirloom-field__veil {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(7, 11, 22, 0.22), rgba(7, 11, 22, 0.42));
+  background: linear-gradient(180deg, rgba(7, 11, 22, 0.08), rgba(7, 11, 22, 0.18));
 }
 
 .store-shell.is-north-path .tn-soon {
