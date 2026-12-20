@@ -68,24 +68,14 @@
 }
 
 .tn-soon__glow {
-  position: absolute;
-  left: 50%;
-  top: 36px;
-  width: 160px;
-  height: 160px;
-  transform: translateX(-50%);
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(201, 168, 76, 0.22), transparent 68%);
-  filter: blur(10px);
-  animation: tn-soon-pulse 5.2s ease-in-out infinite;
-  pointer-events: none;
+  display: none;
 }
 
 .tn-soon__mark {
   position: relative;
-  width: 108px;
+  width: min(172px, 46vw);
   height: auto;
-  margin: 0 auto 18px;
+  margin: 0 auto 10px;
   filter: none;
 }
 
