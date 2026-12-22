@@ -20,6 +20,7 @@ import {
   LoginPage,
   NorthSocialPage,
   OrdersPage,
+  PoliciesPage,
   PrivacyPage,
   ProductPage,
   ProfilePage,
@@ -53,6 +54,7 @@ function App() {
             <Route path="/login" element={<LoginPage />} />
             <Route path="/signup" element={<SignupPage />} />
             <Route path="/reset-password" element={<ResetPasswordPage />} />
+            <Route path="/policies" element={<PoliciesPage />} />
             <Route path="/privacy" element={<PrivacyPage />} />
             <Route path="/terms" element={<TermsPage />} />
             <Route path="/shipping-policy" element={<ShippingPolicyPage />} />

@@ -22,6 +22,7 @@ export {
   ShippingPolicyPage,
   TermsPage,
 } from "./LegalPages";
+export { PoliciesPage } from "./PoliciesPage";
 export { NorthSocialPage } from "./NorthSocialPage";
 export { OrdersPage } from "./OrdersPage";
 export { ProductPage } from "./ProductPage";

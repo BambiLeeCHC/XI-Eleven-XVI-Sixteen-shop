@@ -150,6 +150,7 @@ export function StoreHeader() {
               <MobileNavLink to="/cart" label="Cart" badge={cartCount} />
               <MobileNavLink to="/size-guide" label="Size guide" />
               <MobileNavLink to="/contact" label="Contact" />
+              <MobileNavLink to="/policies" label="Privacy & Policies" />
               <MobileNavLink to="/privacy" label="Privacy" />
               <MobileNavLink to="/terms" label="Terms" />
               <MobileNavLink to="/shipping-policy" label="Shipping" />
