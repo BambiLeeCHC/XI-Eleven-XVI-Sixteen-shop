@@ -18,6 +18,11 @@ export function StoreFooter() {
             <br />
             Florida, USA
           </p>
+          <div className="mt-6 space-y-1 text-[11px] guest-footer__fine max-w-xs">
+            <p>We never sell your personal information.</p>
+            <p>Your data is used only to make and deliver your piece, communicate about your order, and improve the house.</p>
+            <p>Made to order. Nothing is stored until you request it.</p>
+          </div>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-10">
           <div className="flex flex-col gap-2 serif-quiet text-[16px]">
@@ -39,6 +44,7 @@ export function StoreFooter() {
             </a>
           </div>
           <div className="flex flex-col gap-2 serif-quiet text-[16px]">
+            <Link to="/policies">Privacy & Policies</Link>
             <Link to="/privacy">Privacy</Link>
             <Link to="/terms">Terms</Link>
             <Link to="/shipping-policy">Shipping</Link>
